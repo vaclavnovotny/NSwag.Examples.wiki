@@ -1,5 +1,6 @@
-![.NET Core](https://github.com/vaclavnovotny/NSwag.Examples/workflows/.NET%20Core/badge.svg?branch=main)
+![Build](https://github.com/vaclavnovotny/NSwag.Examples/workflows/.NET%20Core/badge.svg?branch=main) ![Nuget](https://img.shields.io/nuget/v/NSwag.Examples?color=blue)
 # Response and Request Body Examples for NSwag
+This library allows you to programmatically define swagger examples in your NSWag application. Example discovery occurs at start of application and uses reflection. 
 
 ## Install package
 
@@ -80,7 +81,8 @@ public async Task<IActionResult> CreatePerson([FromBody, BindRequired] Person pe
     return Ok();
 }
 ```
-
+Result in swagger:
+![Image of request body](https://github.com/vaclavnovotny/images/blob/main/requestExample.JPG)
 
 ## Response Body
 
@@ -93,3 +95,12 @@ public async Task<IActionResult> GetPerson([FromRoute]int id)
     return Ok(new Person());
 }
 ```
+
+Result in swagger:
+![Image of request body](https://github.com/vaclavnovotny/images/blob/main/responseExampleSingle.JPG)
+
+# Support
+I personally use this NuGet in my projects, so I will keep this repository up-to-date. Any ideas for extending functionalities are welcome, so create an issue with proposal. 
+
+### Did I save your some hours?
+[![ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/U7U72G1A2)
